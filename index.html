@@ -1,64 +1,66 @@
+<!DOCTYPE html>
 <html lang="en">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>TerraQuest Studios</title>
-        <link rel="stylesheet" href="/style.css">
+        <meta name="description" content="TerraQuest Studios: Open source game development">
+        <link rel="canonical" href="https://terraqueststudios.net/">
+        <link rel="icon" type="image/png" href="/assets/icon.png">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.8.1/font/bootstrap-icons.min.css">
-        <link rel="icon" href="/assets/icon.png" />
+        <link rel="stylesheet" href="/style.css">
 
         <meta property="og:type" content="website">
-        <meta property="og:url" content="https://terraquest-studios.github.io">
-        <meta property="og:title" content="Terraquest Studios | HomePage">
-        <meta property="og:description" content="Terraquest Studios: Open source game development">
-        <meta property="og:image" content="https://terraquest-studios.github.io/assets/hero.jpg">
+        <meta property="og:url" content="https://terraqueststudios.net/">
+        <meta property="og:title" content="TerraQuest Studios">
+        <meta property="og:description" content="Open source game development">
+        <meta property="og:image" content="https://terraqueststudios.net/assets/hero.jpg">
     </head>
     <body>
-        <section id="hero" class="hero">
-            <div class="hero-content">
-                <h1>TerraQuest Studios</h1>
-                <h5>Open source game development</h5>
-                <a class="button is-teal" href="#about">About Us</a>
+        <header class="hero">
+            <h1>TerraQuest Studios</h1>
+            <p class="tagline">Open source game development</p>
+            <div class="button-row">
+                <a class="button" href="#about">About Us</a>
+                <a class="button" href="https://blog.terraqueststudios.net/">Blog</a>
             </div>
-        </section>
-        <section id="about" class="about">
-            <div class="about-content">
-                <h4>Built With Minetest Engine</h4>
-                <p>An open source voxel game engine that is available for Windows, macOS, GNU/Linux, FreeBSD, OpenBSD, DragonFly BSD, and Andriod</p>
-                <br>
-                <a class="minetest-logo" href="https://www.minetest.net"><img alt="Minetest logo" src="/assets/minetest.svg"></a>
-            </div>
-        </section>
-        <section class="projects">
-            <div class="projects-content">
-                <div class="project-container">
-                    <a class="project-img" href="https://content.minetest.net/packages/wsor4035/farlands_reloaded/"><img src="/assets/project_farlands.png" alt="project farlands"></a>
+        </header>
+        <main>
+            <section id="about" class="about">
+                <h2>Built With Luanti Engine</h2>
+                <div class="about-content">
+                    <p>An open source voxel game engine that is available for Windows, macOS, GNU/Linux, FreeBSD, OpenBSD, DragonFly BSD, and Android</p>
+                    <a class="luanti-logo" href="https://www.luanti.org/"><img src="/assets/luanti.svg" alt="Luanti"></a>
+                </div>
+            </section>
+            <section class="projects" aria-label="Projects">
+                <article class="project">
+                    <a class="project-img" href="https://content.luanti.org/packages/wsor4035/farlands_reloaded/"><img src="/assets/project_farlands.png" alt="Farlands Reloaded on ContentDB" width="2560" height="1280"></a>
                     <div class="project-desc">
-                        <div class="pb-left">
-                            <h5>Farlands Reloaded</h5>
-                            <p>In development technology focused game</p>
+                        <h3>Farlands Reloaded</h3>
+                        <p>In development technology focused game</p>
+                        <a class="button" href="https://content.luanti.org/packages/wsor4035/farlands_reloaded/">View on ContentDB</a>
+                    </div>
+                </article>
+                <article class="project">
+                    <a class="project-img" href="/minekart/"><img src="/assets/project_minekart.jpg" alt="About MineKart" width="1280" height="640"></a>
+                    <div class="project-desc">
+                        <h3>MineKart</h3>
+                        <p>Racing game with procedurally generated tracks</p>
+                        <div class="button-row">
+                            <a class="button" href="/minekart/game/">Play in browser</a>
+                            <a class="button" href="/minekart/">Learn more</a>
                         </div>
                     </div>
-                </div>
-                <div class="project-container">
-                    <div class="project-desc">
-                        <div class="pb-right">
-                            <h5>Minekart</h5>
-                            <p>Racing Game with procedurally generated tracks</p>
-                        </div>
-                    </div>
-                    <a class="project-img" href="https://content.minetest.net/packages/wsor4035/minekart/"><img src="/assets/project_minekart.png" alt="project minekart"></a>
-                </div>
+                </article>
+            </section>
+        </main>
+        <footer class="footer">
+            <p>Copyright © TerraQuest Studios 2021-<script>document.write(new Date().getFullYear())</script></p>
+            <div class="footer-icons">
+                <a class="bi bi-github" href="https://github.com/terraquest-studios" aria-label="GitHub"></a>
+                <a class="bi bi-rss" href="https://blog.terraqueststudios.net/" aria-label="Blog"></a>
             </div>
-        </section>
-        <section class="footer">
-            <div class="footer-content">
-                <p>Copyright © TerraQuest Studios 2021-<script>document.write(new Date().getFullYear())</script></p>
-                <div class="footer-icons">
-                    <a class="bi bi-github" href="https://github.com/terraquest-studios"></a>
-                    <a class="bi bi-twitter" href="https://twitter.com/TQ_Studios"></a>
-                </div>
-            </div>
-        </section>
+        </footer>
     </body>
 </html>
